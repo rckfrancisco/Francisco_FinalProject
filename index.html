@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Rickmer.</a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3>Hello, It's Me</h3>
+            <h1>Rickmer Aivan</h1>
+            <h3>And I'm a <span class="multiple-text"></span></h3>
+            <p>A motivated Information Technology student seeking an entry-level position where I can apply my technical skills, creativity, and problem-solving abilities while continuously learning and contributing to the growth of the organization. And aspiring Graphic Artist seeking an opportunity to apply creative thinking and design skills in branding, digital, and print media while gaining professional experience and contributing to the organization’s visual identity.</p>
+            <div class="social-media">
+                <a href="https://www.facebook.com/rickmeraivan.francisco.3" target="_blank" rel="noopener noreferrer"><i class='bx bxl-facebook' ></i></a>
+                <a href="https://www.instagram.com/rckmr_" target="_blank" rel="noopener noreferrer"><i class='bx bxl-instagram' ></i></a>
+                <a href="https://www.tiktok.com/jiueap" target="_blank" rel="noopener noreferrer"><i class='bx bxl-tiktok' ></i></a>
+                <a href="#"><i class='bx bxl-linkedin' ></i></a>
+            </div>
+            <a href="images/RESUME NI AIVAN.pdf" class="btn" target="_blank" rel="noopener noreferrer">Download CV</a>
+        </div>
+
+        <div class="home-img">
+            <img src="images/home.png" alt="">
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="images/about.jpeg" alt="">
+        </div>
+
+        <div class="about-content">
+            <h1 class="heading">About <span>Me</span></h1>
+            <h3>IT Student</h3>
+            <p>I am Rickmer Aivan Francisco, 23 years old I’m currently living at Obando, Bulacan and studying at Global Reciprocal Colleges. I am working as a Photobooth Operator every weekends and I like what I’m doing. I like being lonely and listening to music and I also like riding bicycle and I spent most of my time using my computer. I want to finish my studies have the good life I think I deserve and I will work for it because there so many people believe in me and they are my inspiration.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="heading">Our <span>Services</span></h2>
+
+        <div class="services-container">
+            <div class="services-box">
+                <i class="bx bx-code-alt"></i>
+                <h3>Web Development</h3>
+                <p>I create responsive and user-friendly websites using HTML, CSS, and JavaScript.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="services-box">
+                <i class="bx bxs-paint"></i>
+                <h3>Graphic Design</h3>
+                <p>I design visually appealing graphics using Photoshop and Canva for branding and marketing.             </p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+
+            <div class="services-box">
+                <i class="bx bx-bar-chart"></i>
+                <h3>Digital Marketing</h3>
+                <p>I help promote businesses through data management using Excel, Word, and online marketing tools.</p>
+                <a href="#" class="btn">Read More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">My <span>Projects</span></h2>
+        
+        <div class="portfolio-container">
+            <div class="portfolio-box">
+                <img src="images/project01.png" alt="">
+                <div class="portfolio-layer">
+                    <h4>Library Management for HITC</h4>
+                    <p>Our Capstone Project. Manages the inventory and borrowing of every student in HITC Library</p>
+                    <a href="#"><i class='bx bx-link-external'> </i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="images/project02.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Life Below Water - Hackathon 2025</h4>
+                    <p>Website for Hackathon. "Life Below Water" (SDG 14) is a United Nations Sustainable Development Goal aimed at conserving and sustainably using the world's oceans, seas, and marine resources.</p>
+                    <a href="#"><i class='bx bx-link-external'> </i></a>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <img src="images/project03.jpg" alt="">
+                <div class="portfolio-layer">
+                    <h4>Video Resume</h4>
+                    <p>My ANIVID Final Project. A video that shows about myself and my interests.</p>
+                    <a href="https://youtu.be/g3R5f1V8STA" target="_blank" rel="noopener noreferrer"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me!</span></h2>
+
+        <form id="contactForm">
+    <div class="input-box">
+        <input type="text" name="fullName" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required> 
+    </div>
+    <div class="input-box">
+        <input type="number" name="mobile" placeholder="Mobile Number">
+        <input type="text" name="subject" placeholder="Email Subject"> 
+    </div>
+    <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+    <input type="submit" value="Send Message" class="btn">
+</form>
+
+    </section>
+
+<footer class="footer">
+    <div class="footer-text">
+        <p>Copyright &copy; 2026 by Rickmer Aivan Francisco | All Rights Reserved.</p>
+    </div>
+
+    <div class="footer-iconTop">
+        <a href="#home"><i class='bx bx-up-arrow-alt'></i></a>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
